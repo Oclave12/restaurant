@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f3f4f6; }
+.container { width: 100%; max-width: 900px; margin: 20px auto; padding: 20px; background:white; border-radius:8px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.menu-item { display:flex; justify-content:space-between; margin:10px 0; padding:10px; border-bottom:1px solid #eee;}
+.button { background:#047857; color:white; padding:8px 12px; border-radius:6px; cursor:pointer; }
+.cart { margin-top:20px; padding:10px; background:#fffbe6; border-radius:6px; }
